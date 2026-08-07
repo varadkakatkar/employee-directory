@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Sharma",
+    "designation": "Senior Software Engineer",
+    "department": "Engineering",
+    "city": "Pune",
+    "experience": 6.5,
+    "status": "Active"
+  },
+  {
+    "id": 2,
+    "name": "Ananya Singh",
+    "designation": "Product Manager",
+    "department": "Product",
+    "city": "Bengaluru",
+    "experience": 8,
+    "status": "Active"
+  },
+  {
+    "id": 3,
+    "name": "Vivaan Patel",
+    "designation": "Data Analyst",
+    "department": "Data Science",
+    "city": "Ahmedabad",
+    "experience": 2.5,
+    "status": "Probation"
+  },
+  {
+    "id": 4,
+    "name": "Diya Reddy",
+    "designation": "UX Researcher",
+    "department": "Design",
+    "city": "Hyderabad",
+    "experience": 4,
+    "status": "Active"
+  },
+  {
+    "id": 5,
+    "name": "Aditya Rao",
+    "designation": "DevOps Engineer",
+    "department": "Engineering",
+    "city": "Chennai",
+    "experience": 5,
+    "status": "On Leave"
+  },
+  {
+    "id": 6,
+    "name": "Saanvi Kapoor",
+    "designation": "HR Business Partner",
+    "department": "Human Resources",
+    "city": "Gurugram",
+    "experience": 7,
+    "status": "Active"
+  },
+  {
+    "id": 7,
+    "name": "Vihaan Mehta",
+    "designation": "Financial Analyst",
+    "department": "Finance",
+    "city": "Mumbai",
+    "experience": 3,
+    "status": "Notice Period"
+  },
+  {
+    "id": 8,
+    "name": "Aadhya Menon",
+    "designation": "Customer Success Manager",
+    "department": "Customer Support",
+    "city": "Kochi",
+    "experience": 4.5,
+    "status": "Inactive"
+  }
+]

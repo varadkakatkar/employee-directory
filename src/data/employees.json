@@ -1,0 +1,902 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Sharma",
+    "designation": "Senior Software Engineer",
+    "department": "Engineering",
+    "city": "Pune",
+    "experience": 6.5,
+    "status": "Active"
+  },
+  {
+    "id": 2,
+    "name": "Ananya Singh",
+    "designation": "Product Manager",
+    "department": "Product",
+    "city": "Bengaluru",
+    "experience": 8,
+    "status": "Active"
+  },
+  {
+    "id": 3,
+    "name": "Vivaan Patel",
+    "designation": "Data Analyst",
+    "department": "Data Science",
+    "city": "Ahmedabad",
+    "experience": 2.5,
+    "status": "Probation"
+  },
+  {
+    "id": 4,
+    "name": "Diya Reddy",
+    "designation": "UX Researcher",
+    "department": "Design",
+    "city": "Hyderabad",
+    "experience": 4,
+    "status": "Active"
+  },
+  {
+    "id": 5,
+    "name": "Aditya Rao",
+    "designation": "DevOps Engineer",
+    "department": "Engineering",
+    "city": "Chennai",
+    "experience": 5,
+    "status": "On Leave"
+  },
+  {
+    "id": 6,
+    "name": "Saanvi Kapoor",
+    "designation": "HR Business Partner",
+    "department": "Human Resources",
+    "city": "Gurugram",
+    "experience": 7,
+    "status": "Active"
+  },
+  {
+    "id": 7,
+    "name": "Vihaan Mehta",
+    "designation": "Financial Analyst",
+    "department": "Finance",
+    "city": "Mumbai",
+    "experience": 3,
+    "status": "Notice Period"
+  },
+  {
+    "id": 8,
+    "name": "Aadhya Menon",
+    "designation": "Customer Success Manager",
+    "department": "Customer Support",
+    "city": "Kochi",
+    "experience": 4.5,
+    "status": "Inactive"
+  },
+  {
+    "id": 9,
+    "name": "Arjun Nair",
+    "designation": "Backend Developer",
+    "department": "Engineering",
+    "city": "Thiruvananthapuram",
+    "experience": 3.5,
+    "status": "Active"
+  },
+  {
+    "id": 10,
+    "name": "Myra Chopra",
+    "designation": "Brand Manager",
+    "department": "Marketing",
+    "city": "New Delhi",
+    "experience": 9,
+    "status": "Active"
+  },
+  {
+    "id": 11,
+    "name": "Sai Krishnan",
+    "designation": "Machine Learning Engineer",
+    "department": "Data Science",
+    "city": "Bengaluru",
+    "experience": 6,
+    "status": "Active"
+  },
+  {
+    "id": 12,
+    "name": "Anika Ghosh",
+    "designation": "Graphic Designer",
+    "department": "Design",
+    "city": "Kolkata",
+    "experience": 2,
+    "status": "Probation"
+  },
+  {
+    "id": 13,
+    "name": "Reyansh Gupta",
+    "designation": "Business Development Manager",
+    "department": "Sales",
+    "city": "Noida",
+    "experience": 7.5,
+    "status": "Active"
+  },
+  {
+    "id": 14,
+    "name": "Navya Rathore",
+    "designation": "Talent Acquisition Specialist",
+    "department": "Human Resources",
+    "city": "Jaipur",
+    "experience": 3,
+    "status": "Active"
+  },
+  {
+    "id": 15,
+    "name": "Ayaan Khan",
+    "designation": "QA Engineer",
+    "department": "Quality Assurance",
+    "city": "Lucknow",
+    "experience": 2.5,
+    "status": "Active"
+  },
+  {
+    "id": 16,
+    "name": "Kiara Fernandes",
+    "designation": "Legal Counsel",
+    "department": "Legal",
+    "city": "Mumbai",
+    "experience": 10,
+    "status": "Active"
+  },
+  {
+    "id": 17,
+    "name": "Krishna Iyer",
+    "designation": "Tech Lead",
+    "department": "Engineering",
+    "city": "Chennai",
+    "experience": 11,
+    "status": "Active"
+  },
+  {
+    "id": 18,
+    "name": "Ira Bhatt",
+    "designation": "Accountant",
+    "department": "Finance",
+    "city": "Surat",
+    "experience": 4,
+    "status": "On Leave"
+  },
+  {
+    "id": 19,
+    "name": "Ishaan Verma",
+    "designation": "Cloud Architect",
+    "department": "Engineering",
+    "city": "Hyderabad",
+    "experience": 12,
+    "status": "Active"
+  },
+  {
+    "id": 20,
+    "name": "Prisha Saxena",
+    "designation": "Content Strategist",
+    "department": "Marketing",
+    "city": "Indore",
+    "experience": 3.5,
+    "status": "Active"
+  },
+  {
+    "id": 21,
+    "name": "Shaurya Malhotra",
+    "designation": "Network Engineer",
+    "department": "IT Support",
+    "city": "Chandigarh",
+    "experience": 5.5,
+    "status": "Active"
+  },
+  {
+    "id": 22,
+    "name": "Riya Trivedi",
+    "designation": "Operations Executive",
+    "department": "Operations",
+    "city": "Vadodara",
+    "experience": 1.5,
+    "status": "Probation"
+  },
+  {
+    "id": 23,
+    "name": "Atharv Deshmukh",
+    "designation": "Full Stack Developer",
+    "department": "Engineering",
+    "city": "Pune",
+    "experience": 4,
+    "status": "Active"
+  },
+  {
+    "id": 24,
+    "name": "Meera Pandey",
+    "designation": "Payroll Specialist",
+    "department": "Human Resources",
+    "city": "Bhopal",
+    "experience": 6,
+    "status": "Active"
+  },
+  {
+    "id": 25,
+    "name": "Advik Bose",
+    "designation": "BI Developer",
+    "department": "Data Science",
+    "city": "Kolkata",
+    "experience": 5,
+    "status": "Notice Period"
+  },
+  {
+    "id": 26,
+    "name": "Tanvi Shetty",
+    "designation": "Product Designer",
+    "department": "Design",
+    "city": "Mangaluru",
+    "experience": 3.5,
+    "status": "Active"
+  },
+  {
+    "id": 27,
+    "name": "Pranav Joshi",
+    "designation": "Engineering Manager",
+    "department": "Engineering",
+    "city": "Pune",
+    "experience": 13,
+    "status": "Active"
+  },
+  {
+    "id": 28,
+    "name": "Aarohi Mishra",
+    "designation": "SEO Specialist",
+    "department": "Marketing",
+    "city": "Lucknow",
+    "experience": 2,
+    "status": "Active"
+  },
+  {
+    "id": 29,
+    "name": "Dhruv Chatterjee",
+    "designation": "Security Analyst",
+    "department": "IT Support",
+    "city": "Kolkata",
+    "experience": 8,
+    "status": "Active"
+  },
+  {
+    "id": 30,
+    "name": "Sara Dsouza",
+    "designation": "HR Executive",
+    "department": "Human Resources",
+    "city": "Panaji",
+    "experience": 1,
+    "status": "Probation"
+  },
+  {
+    "id": 31,
+    "name": "Kabir Sethi",
+    "designation": "Account Manager",
+    "department": "Sales",
+    "city": "New Delhi",
+    "experience": 6,
+    "status": "Active"
+  },
+  {
+    "id": 32,
+    "name": "Nitara Chauhan",
+    "designation": "Compliance Officer",
+    "department": "Legal",
+    "city": "Gurugram",
+    "experience": 7,
+    "status": "Active"
+  },
+  {
+    "id": 33,
+    "name": "Ritvik Bansal",
+    "designation": "Frontend Developer",
+    "department": "Engineering",
+    "city": "Noida",
+    "experience": 3,
+    "status": "Active"
+  },
+  {
+    "id": 34,
+    "name": "Avni Bhatia",
+    "designation": "Social Media Manager",
+    "department": "Marketing",
+    "city": "New Delhi",
+    "experience": 4,
+    "status": "On Leave"
+  },
+  {
+    "id": 35,
+    "name": "Aryan Kulkarni",
+    "designation": "Automation Test Engineer",
+    "department": "Quality Assurance",
+    "city": "Pune",
+    "experience": 5,
+    "status": "Active"
+  },
+  {
+    "id": 36,
+    "name": "Zara Sheikh",
+    "designation": "Technical Support Specialist",
+    "department": "Customer Support",
+    "city": "Hyderabad",
+    "experience": 2.5,
+    "status": "Active"
+  },
+  {
+    "id": 37,
+    "name": "Yash Agarwal",
+    "designation": "Finance Manager",
+    "department": "Finance",
+    "city": "Mumbai",
+    "experience": 14,
+    "status": "Active"
+  },
+  {
+    "id": 38,
+    "name": "Ishita Roy",
+    "designation": "Data Engineer",
+    "department": "Data Science",
+    "city": "Bengaluru",
+    "experience": 6.5,
+    "status": "Active"
+  },
+  {
+    "id": 39,
+    "name": "Rudra Pillai",
+    "designation": "Supply Chain Analyst",
+    "department": "Operations",
+    "city": "Coimbatore",
+    "experience": 4.5,
+    "status": "Active"
+  },
+  {
+    "id": 40,
+    "name": "Sanjana Dubey",
+    "designation": "Associate Product Manager",
+    "department": "Product",
+    "city": "Bengaluru",
+    "experience": 2,
+    "status": "Probation"
+  },
+  {
+    "id": 41,
+    "name": "Rohan Thakur",
+    "designation": "Principal Engineer",
+    "department": "Engineering",
+    "city": "Bengaluru",
+    "experience": 15,
+    "status": "Active"
+  },
+  {
+    "id": 42,
+    "name": "Neha Aggarwal",
+    "designation": "Marketing Head",
+    "department": "Marketing",
+    "city": "New Delhi",
+    "experience": 12,
+    "status": "Active"
+  },
+  {
+    "id": 43,
+    "name": "Karan Ahuja",
+    "designation": "Inside Sales Representative",
+    "department": "Sales",
+    "city": "Chandigarh",
+    "experience": 2,
+    "status": "Inactive"
+  },
+  {
+    "id": 44,
+    "name": "Pooja Hegde",
+    "designation": "UI Designer",
+    "department": "Design",
+    "city": "Bengaluru",
+    "experience": 3,
+    "status": "Active"
+  },
+  {
+    "id": 45,
+    "name": "Nikhil Warrier",
+    "designation": "Mobile App Developer",
+    "department": "Engineering",
+    "city": "Kochi",
+    "experience": 5,
+    "status": "Active"
+  },
+  {
+    "id": 46,
+    "name": "Sneha Kamath",
+    "designation": "Business Analyst",
+    "department": "Product",
+    "city": "Mumbai",
+    "experience": 6,
+    "status": "Active"
+  },
+  {
+    "id": 47,
+    "name": "Siddharth Jain",
+    "designation": "System Administrator",
+    "department": "IT Support",
+    "city": "Jaipur",
+    "experience": 9,
+    "status": "Active"
+  },
+  {
+    "id": 48,
+    "name": "Divya Prasad",
+    "designation": "Research Associate",
+    "department": "Research",
+    "city": "Hyderabad",
+    "experience": 3,
+    "status": "Active"
+  },
+  {
+    "id": 49,
+    "name": "Manav Grover",
+    "designation": "Logistics Coordinator",
+    "department": "Operations",
+    "city": "Ludhiana",
+    "experience": 4,
+    "status": "Notice Period"
+  },
+  {
+    "id": 50,
+    "name": "Shruti Lokhande",
+    "designation": "QA Lead",
+    "department": "Quality Assurance",
+    "city": "Pune",
+    "experience": 8,
+    "status": "Active"
+  },
+  {
+    "id": 51,
+    "name": "Varun Rajput",
+    "designation": "Sales Executive",
+    "department": "Sales",
+    "city": "Jaipur",
+    "experience": 1.5,
+    "status": "Probation"
+  },
+  {
+    "id": 52,
+    "name": "Kavya Balan",
+    "designation": "Software Engineer",
+    "department": "Engineering",
+    "city": "Chennai",
+    "experience": 2,
+    "status": "Active"
+  },
+  {
+    "id": 53,
+    "name": "Harsh Vyas",
+    "designation": "Tax Consultant",
+    "department": "Finance",
+    "city": "Ahmedabad",
+    "experience": 7,
+    "status": "Active"
+  },
+  {
+    "id": 54,
+    "name": "Nandini Chawla",
+    "designation": "Learning and Development Lead",
+    "department": "Human Resources",
+    "city": "New Delhi",
+    "experience": 10,
+    "status": "Active"
+  },
+  {
+    "id": 55,
+    "name": "Tarun Naidu",
+    "designation": "Data Scientist",
+    "department": "Data Science",
+    "city": "Visakhapatnam",
+    "experience": 5.5,
+    "status": "Active"
+  },
+  {
+    "id": 56,
+    "name": "Ritika Sinha",
+    "designation": "Copywriter",
+    "department": "Marketing",
+    "city": "Patna",
+    "experience": 2.5,
+    "status": "Active"
+  },
+  {
+    "id": 57,
+    "name": "Rahul Barot",
+    "designation": "Operations Manager",
+    "department": "Operations",
+    "city": "Surat",
+    "experience": 11,
+    "status": "Active"
+  },
+  {
+    "id": 58,
+    "name": "Payal Mahajan",
+    "designation": "Paralegal",
+    "department": "Legal",
+    "city": "Nagpur",
+    "experience": 3,
+    "status": "Active"
+  },
+  {
+    "id": 59,
+    "name": "Gaurav Solanki",
+    "designation": "IT Support Engineer",
+    "department": "IT Support",
+    "city": "Indore",
+    "experience": 4,
+    "status": "Inactive"
+  },
+  {
+    "id": 60,
+    "name": "Swara Kadam",
+    "designation": "Motion Designer",
+    "department": "Design",
+    "city": "Pune",
+    "experience": 2.5,
+    "status": "Active"
+  },
+  {
+    "id": 61,
+    "name": "Aditi Pawar",
+    "designation": "Product Owner",
+    "department": "Product",
+    "city": "Nashik",
+    "experience": 7,
+    "status": "Active"
+  },
+  {
+    "id": 62,
+    "name": "Omkar Jadhav",
+    "designation": "Site Reliability Engineer",
+    "department": "Engineering",
+    "city": "Pune",
+    "experience": 6,
+    "status": "Active"
+  },
+  {
+    "id": 63,
+    "name": "Megha Tiwari",
+    "designation": "Internal Auditor",
+    "department": "Finance",
+    "city": "Kanpur",
+    "experience": 5,
+    "status": "On Leave"
+  },
+  {
+    "id": 64,
+    "name": "Sameer Qureshi",
+    "designation": "Support Team Lead",
+    "department": "Customer Support",
+    "city": "Hyderabad",
+    "experience": 8,
+    "status": "Active"
+  },
+  {
+    "id": 65,
+    "name": "Bhavna Raut",
+    "designation": "HR Manager",
+    "department": "Human Resources",
+    "city": "Nagpur",
+    "experience": 12,
+    "status": "Active"
+  },
+  {
+    "id": 66,
+    "name": "Vikram Chandran",
+    "designation": "Regional Sales Head",
+    "department": "Sales",
+    "city": "Chennai",
+    "experience": 16,
+    "status": "Active"
+  },
+  {
+    "id": 67,
+    "name": "Rashmi Gowda",
+    "designation": "Senior QA Analyst",
+    "department": "Quality Assurance",
+    "city": "Mysuru",
+    "experience": 6,
+    "status": "Active"
+  },
+  {
+    "id": 68,
+    "name": "Anirudh Sundaram",
+    "designation": "R&D Engineer",
+    "department": "Research",
+    "city": "Bengaluru",
+    "experience": 4.5,
+    "status": "Active"
+  },
+  {
+    "id": 69,
+    "name": "Tejaswini Salunkhe",
+    "designation": "Accounts Payable Executive",
+    "department": "Finance",
+    "city": "Nashik",
+    "experience": 2,
+    "status": "Probation"
+  },
+  {
+    "id": 70,
+    "name": "Devansh Purohit",
+    "designation": "Database Administrator",
+    "department": "IT Support",
+    "city": "Jodhpur",
+    "experience": 7,
+    "status": "Active"
+  },
+  {
+    "id": 71,
+    "name": "Lavanya Subramanian",
+    "designation": "Technical Writer",
+    "department": "Product",
+    "city": "Chennai",
+    "experience": 5,
+    "status": "Active"
+  },
+  {
+    "id": 72,
+    "name": "Rajat Khurana",
+    "designation": "Growth Marketing Manager",
+    "department": "Marketing",
+    "city": "Gurugram",
+    "experience": 9,
+    "status": "Active"
+  },
+  {
+    "id": 73,
+    "name": "Sonal Vaidya",
+    "designation": "Design Lead",
+    "department": "Design",
+    "city": "Mumbai",
+    "experience": 10,
+    "status": "Active"
+  },
+  {
+    "id": 74,
+    "name": "Kunal Dey",
+    "designation": "Solutions Architect",
+    "department": "Engineering",
+    "city": "Kolkata",
+    "experience": 13,
+    "status": "Active"
+  },
+  {
+    "id": 75,
+    "name": "Preeti Chandra",
+    "designation": "Customer Support Executive",
+    "department": "Customer Support",
+    "city": "Bhubaneswar",
+    "experience": 1,
+    "status": "Probation"
+  },
+  {
+    "id": 76,
+    "name": "Abhinav Sarin",
+    "designation": "Key Account Executive",
+    "department": "Sales",
+    "city": "New Delhi",
+    "experience": 5,
+    "status": "Notice Period"
+  },
+  {
+    "id": 77,
+    "name": "Juhi Marathe",
+    "designation": "Technical Recruiter",
+    "department": "Human Resources",
+    "city": "Pune",
+    "experience": 3.5,
+    "status": "Active"
+  },
+  {
+    "id": 78,
+    "name": "Parth Zaveri",
+    "designation": "Investment Analyst",
+    "department": "Finance",
+    "city": "Mumbai",
+    "experience": 4,
+    "status": "Active"
+  },
+  {
+    "id": 79,
+    "name": "Ekta Bhandari",
+    "designation": "Procurement Specialist",
+    "department": "Operations",
+    "city": "Dehradun",
+    "experience": 6,
+    "status": "Active"
+  },
+  {
+    "id": 80,
+    "name": "Nishant Rawat",
+    "designation": "Performance Test Engineer",
+    "department": "Quality Assurance",
+    "city": "Noida",
+    "experience": 5.5,
+    "status": "Active"
+  },
+  {
+    "id": 81,
+    "name": "Suhani Bajaj",
+    "designation": "Group Product Manager",
+    "department": "Product",
+    "city": "Bengaluru",
+    "experience": 11,
+    "status": "Active"
+  },
+  {
+    "id": 82,
+    "name": "Trisha Dutta",
+    "designation": "Research Scientist",
+    "department": "Research",
+    "city": "Kolkata",
+    "experience": 9,
+    "status": "Active"
+  },
+  {
+    "id": 83,
+    "name": "Vaishnavi More",
+    "designation": "Interaction Designer",
+    "department": "Design",
+    "city": "Pune",
+    "experience": 4,
+    "status": "On Leave"
+  },
+  {
+    "id": 84,
+    "name": "Charvi Anand",
+    "designation": "Contract Manager",
+    "department": "Legal",
+    "city": "New Delhi",
+    "experience": 8,
+    "status": "Active"
+  },
+  {
+    "id": 85,
+    "name": "Anushka Bora",
+    "designation": "Email Marketing Specialist",
+    "department": "Marketing",
+    "city": "Jaipur",
+    "experience": 2,
+    "status": "Inactive"
+  },
+  {
+    "id": 86,
+    "name": "Mahi Talwar",
+    "designation": "Facilities Manager",
+    "department": "Operations",
+    "city": "Gurugram",
+    "experience": 7.5,
+    "status": "Active"
+  },
+  {
+    "id": 87,
+    "name": "Rhea Contractor",
+    "designation": "Corporate Trainer",
+    "department": "Human Resources",
+    "city": "Mumbai",
+    "experience": 6,
+    "status": "Active"
+  },
+  {
+    "id": 88,
+    "name": "Simran Gill",
+    "designation": "Sales Operations Analyst",
+    "department": "Sales",
+    "city": "Amritsar",
+    "experience": 3,
+    "status": "Active"
+  },
+  {
+    "id": 89,
+    "name": "Ayesha Sayyed",
+    "designation": "Support Engineer",
+    "department": "Customer Support",
+    "city": "Pune",
+    "experience": 2,
+    "status": "Probation"
+  },
+  {
+    "id": 90,
+    "name": "Devika Rane",
+    "designation": "Financial Controller",
+    "department": "Finance",
+    "city": "Mumbai",
+    "experience": 15,
+    "status": "Active"
+  },
+  {
+    "id": 91,
+    "name": "Farhan Sheikh",
+    "designation": "Android Developer",
+    "department": "Engineering",
+    "city": "Hyderabad",
+    "experience": 4.5,
+    "status": "Active"
+  },
+  {
+    "id": 92,
+    "name": "Imran Baig",
+    "designation": "iOS Developer",
+    "department": "Engineering",
+    "city": "Bengaluru",
+    "experience": 5,
+    "status": "Active"
+  },
+  {
+    "id": 93,
+    "name": "Joseph Mathew",
+    "designation": "Quality Analyst",
+    "department": "Quality Assurance",
+    "city": "Kochi",
+    "experience": 3,
+    "status": "Notice Period"
+  },
+  {
+    "id": 94,
+    "name": "Ronit Sanghvi",
+    "designation": "Business Intelligence Analyst",
+    "department": "Data Science",
+    "city": "Ahmedabad",
+    "experience": 6,
+    "status": "Active"
+  },
+  {
+    "id": 95,
+    "name": "Aakash Dhillon",
+    "designation": "Cybersecurity Engineer",
+    "department": "IT Support",
+    "city": "Chandigarh",
+    "experience": 8,
+    "status": "Active"
+  },
+  {
+    "id": 96,
+    "name": "Bhavesh Parekh",
+    "designation": "Warehouse Supervisor",
+    "department": "Operations",
+    "city": "Rajkot",
+    "experience": 10,
+    "status": "Active"
+  },
+  {
+    "id": 97,
+    "name": "Chirag Lalwani",
+    "designation": "Partnerships Manager",
+    "department": "Sales",
+    "city": "Mumbai",
+    "experience": 7,
+    "status": "Active"
+  },
+  {
+    "id": 98,
+    "name": "Dev Acharya",
+    "designation": "Innovation Lead",
+    "department": "Research",
+    "city": "Bengaluru",
+    "experience": 14,
+    "status": "Active"
+  },
+  {
+    "id": 99,
+    "name": "Faisal Ansari",
+    "designation": "Frontend Architect",
+    "department": "Engineering",
+    "city": "Lucknow",
+    "experience": 9,
+    "status": "Active"
+  },
+  {
+    "id": 100,
+    "name": "Girish Hebbar",
+    "designation": "Chief Technology Officer",
+    "department": "Engineering",
+    "city": "Bengaluru",
+    "experience": 20,
+    "status": "Active"
+  }
+]
