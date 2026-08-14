@@ -14,18 +14,37 @@ export const mapApiUserToEmployee = (user) => ({
 
 export const formatEmployees = (users = []) => users.map(mapApiUserToEmployee);
 
+const toQueryString = (params = {}) => {
+  const searchParams = new URLSearchParams();
+
+  Object.entries(params).forEach(([key, value]) => {
+    if (value === undefined || value === null || value === "") {
+      return;
+    }
+
+    searchParams.set(key, String(value));
+  });
+
+  return searchParams.toString();
+};
+
 const buildEmployeesUrl = (skip, limit, search = "", department = "") => {
-  const params = `skip=${skip}&limit=${limit}`;
+  const params = {
+    skip,
+    limit,
+  };
+  let path = EMPLOYEE_API_URL;
 
   if (search.trim()) {
-    return `${EMPLOYEE_API_URL}/search?q=${encodeURIComponent(search.trim())}&${params}`;
+    path = `${EMPLOYEE_API_URL}/search`;
+    params.q = search.trim();
+  } else if (department) {
+    path = `${EMPLOYEE_API_URL}/filter`;
+    params.key = "company.department";
+    params.value = department;
   }
 
-  if (department) {
-    return `${EMPLOYEE_API_URL}/filter?key=company.department&value=${encodeURIComponent(department)}&${params}`;
-  }
-
-  return `${EMPLOYEE_API_URL}?${params}`;
+  return `${path}?${toQueryString(params)}`;
 };
 
 export const fetchEmployees = async (
