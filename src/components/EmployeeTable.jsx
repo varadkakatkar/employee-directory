@@ -1,67 +1,30 @@
-// import employees from "../data/employees-sample.json";
-// import employees from "../data/employees.json";
-import { useEffect, useState } from "react";
-import {
-  DEPARTMENTS,
-  EMPLOYEE_PAGE_SIZE,
-  STATUS,
-} from "../utilities/constants";
+import { DEPARTMENTS, PAGE_SIZE_OPTIONS } from "../utilities/constants";
+import useEmployeeTable from "../hooks/useEmployeeTable";
 
 const EmployeeTable = () => {
-  const [currentPage, setCurrentPage] = useState(1);
-  const [employees, setEMployees] = useState([]);
-  const totalEmployees = employees?.length ?? 0;
-  const totalPages = Math.max(
-    1,
-    Math.ceil(totalEmployees / EMPLOYEE_PAGE_SIZE),
-  );
-  const startIndex = (currentPage - 1) * EMPLOYEE_PAGE_SIZE;
-  const endIndex = Math.min(startIndex + EMPLOYEE_PAGE_SIZE, totalEmployees);
-  const visibleStart = totalEmployees === 0 ? 0 : startIndex + 1;
-
-  const handleNextPage = () => {
-    setCurrentPage((prevPage) => Math.min(prevPage + 1, totalPages));
-  };
-  const formatEmployees = (data) => {
-    if (!data) {
-      return;
-    }
-    const dt = data.users.map((user) => ({
-      id: user.id,
-      name: `${user.firstName} ${user.lastName}`,
-      designation: user.company.title,
-      department: user.company.department,
-      city: user.address.city,
-      experience: Math.floor(Math.random() * 10) + 1,
-      status: STATUS,
-    }));
-
-    console.log(dt);
-    setEMployees(dt);
-  };
-  const fetchEmployee = async () => {
-    const employees = await fetch("https://dummyjson.com/users?limit=100");
-    const data = await employees.json();
-    console.log(data);
-    formatEmployees(data);
-  };
-
-  useEffect(() => {
-    fetchEmployee();
-  }, []);
-  const paginatedEmployees = employees.slice(startIndex, endIndex);
-  const pageNumbers = Array.from(
-    { length: totalPages },
-    (_, index) => index + 1,
-  );
-
-  const handlePageChange = (pageNumber) => {
-    setCurrentPage(pageNumber);
-  };
-
-  const handlePreviousPage = () => {
-    setCurrentPage((prevPage) => Math.max(prevPage - 1, 1));
-  };
+  const {
+    employees,
+    totalEmployees,
+    currentPage,
+    pageSize,
+    jumpPage,
+    searchTerm,
+    department,
+    totalPages,
+    visibleStart,
+    endIndex,
+    visiblePages,
+    setJumpPage,
+    handlePageChange,
+    handleNextPage,
+    handlePreviousPage,
+    handleFirstPage,
+    handleLastPage,
+    handleJumpToPage,
+    handlePageSizeChange,
+    handleSearchChange,
+    handleDepartmentChange,
+  } = useEmployeeTable();
 
   return (
     <>
@@ -90,6 +53,8 @@ const EmployeeTable = () => {
                 id="employeeSearch"
                 placeholder="Search by name, city, or department"
                 aria-describedby="employeeSearchIcon"
+                value={searchTerm}
+                onChange={handleSearchChange}
               />
             </div>
           </div>
@@ -100,10 +65,15 @@ const EmployeeTable = () => {
             >
               Filter by Department
             </label>
-            <select className="form-select" id="departmentFilter">
-              {DEPARTMENTS.map((department) => (
-                <option key={department.value} value={department.value}>
-                  {department.label}
+            <select
+              className="form-select"
+              id="departmentFilter"
+              value={department}
+              onChange={handleDepartmentChange}
+            >
+              {DEPARTMENTS.map((item) => (
+                <option key={item.value} value={item.value}>
+                  {item.label}
                 </option>
               ))}
             </select>
@@ -134,7 +104,7 @@ const EmployeeTable = () => {
               </tr>
             </thead>
             <tbody>
-              {paginatedEmployees.map((emp) => {
+              {employees.map((emp) => {
                 return (
                   <tr key={emp.id}>
                     <td>{emp.name}</td>
@@ -158,9 +128,69 @@ const EmployeeTable = () => {
               })}
             </tbody>
           </table>{" "}
-          <div className="d-flex justify-content-end">
+          <div className="d-flex flex-wrap justify-content-between align-items-center gap-3">
+            <div className="d-flex flex-wrap align-items-center gap-2">
+              <label
+                htmlFor="jumpToPage"
+                className="form-label text-muted mb-0 small"
+              >
+                Go to page
+              </label>
+              <input
+                type="number"
+                min="1"
+                max={totalPages}
+                className="form-control w-auto"
+                id="jumpToPage"
+                value={jumpPage}
+                onChange={(event) => setJumpPage(event.target.value)}
+                onKeyDown={(event) => {
+                  if (event.key === "Enter") {
+                    handleJumpToPage();
+                  }
+                }}
+              />
+              <button
+                type="button"
+                className="btn btn-outline-secondary"
+                onClick={handleJumpToPage}
+              >
+                Go
+              </button>
+              <label
+                htmlFor="pageSizeSelect"
+                className="form-label text-muted mb-0 small"
+              >
+                Rows per page
+              </label>
+              <select
+                className="form-select w-auto"
+                id="pageSizeSelect"
+                value={pageSize}
+                onChange={handlePageSizeChange}
+              >
+                {PAGE_SIZE_OPTIONS.map((size) => (
+                  <option key={size} value={size}>
+                    {size}
+                  </option>
+                ))}
+              </select>
+            </div>
             <nav aria-label="Employee table pagination">
               <ul className="pagination mb-0">
+                <li
+                  className={`page-item ${currentPage === 1 ? "disabled" : ""}`}
+                >
+                  <button
+                    type="button"
+                    className="page-link"
+                    aria-label="First"
+                    onClick={handleFirstPage}
+                    disabled={currentPage === 1}
+                  >
+                    <span aria-hidden="true">&laquo;&laquo;</span>
+                  </button>
+                </li>
                 <li
                   className={`page-item ${currentPage === 1 ? "disabled" : ""}`}
                 >
@@ -175,23 +205,36 @@ const EmployeeTable = () => {
                   </button>
                 </li>
 
-                {pageNumbers.map((pageNumber) => (
-                  <li
-                    key={pageNumber}
-                    className={`page-item ${currentPage === pageNumber ? "active" : ""}`}
-                  >
-                    <button
-                      type="button"
-                      className="page-link"
-                      onClick={() => handlePageChange(pageNumber)}
-                      aria-current={
-                        currentPage === pageNumber ? "page" : undefined
-                      }
+                {visiblePages.map((pageItem, index) => {
+                  if (pageItem === "...") {
+                    return (
+                      <li
+                        key={`ellipsis-${index}`}
+                        className="page-item disabled"
+                      >
+                        <span className="page-link">...</span>
+                      </li>
+                    );
+                  }
+
+                  return (
+                    <li
+                      key={pageItem}
+                      className={`page-item ${currentPage === pageItem ? "active" : ""}`}
                     >
-                      {pageNumber}
-                    </button>
-                  </li>
-                ))}
+                      <button
+                        type="button"
+                        className="page-link"
+                        onClick={() => handlePageChange(pageItem)}
+                        aria-current={
+                          currentPage === pageItem ? "page" : undefined
+                        }
+                      >
+                        {pageItem}
+                      </button>
+                    </li>
+                  );
+                })}
 
                 <li
                   className={`page-item ${currentPage === totalPages ? "disabled" : ""}`}
@@ -204,6 +247,19 @@ const EmployeeTable = () => {
                     disabled={currentPage === totalPages}
                   >
                     <span aria-hidden="true">&raquo;</span>
+                  </button>
+                </li>
+                <li
+                  className={`page-item ${currentPage === totalPages ? "disabled" : ""}`}
+                >
+                  <button
+                    type="button"
+                    className="page-link"
+                    aria-label="Last"
+                    onClick={handleLastPage}
+                    disabled={currentPage === totalPages}
+                  >
+                    <span aria-hidden="true">&raquo;&raquo;</span>
                   </button>
                 </li>
               </ul>
